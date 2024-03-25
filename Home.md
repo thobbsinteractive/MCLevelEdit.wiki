@@ -1,4 +1,4 @@
-I designed to Magic Carpet Level editor to be easy to use, but not it is far from perfect. I hope you will find guidance here for what you are trying to do. If not, then check out our discord. Our small community is eager to help: https://discord.gg/tsYkEmY7
+I designed to Magic Carpet Level editor to be easy to use, but it is far from perfect. I hope you will find guidance here for what you are trying to do. If not, then check out our discord. Our small community is eager to help: https://discord.gg/tsYkEmY7
 
 ## Getting started by building a basic level
 
