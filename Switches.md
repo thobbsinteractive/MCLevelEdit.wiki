@@ -10,6 +10,8 @@ Or
 
 b) the player kills certain creatures
 
+### Edit Switch Tool
+
 You can create Switches using the Edit Switch Tool.
 
 ![image](https://github.com/thobbsinteractive/MCLevelEdit/assets/19335188/37c398ed-fd85-4348-8710-6aa479868f23)
