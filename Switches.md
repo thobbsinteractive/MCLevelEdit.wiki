@@ -1,5 +1,3 @@
-## Switches
-
 Switches enable more complex level design by hiding elements of the game until a condition has been met. Every single player level in Magic Carpet will use one or more switches. 
 
 Broadly speaking, most switches trigger when either:
@@ -10,7 +8,7 @@ Or
 
 b) the player kills certain creatures
 
-### Edit Switch Tool
+## Edit Switch Tool
 
 You can create Switches using the Edit Switch Tool.
 
@@ -33,7 +31,7 @@ To link switches together in this manner, the later switch in the chain needs to
 
 All switches are represented by a circular area on the map. This area determines where switches triggered by entering or exiting its area will fire. The Switch Size field determines the size of this circle of effect on the map. While a size can be set for e.g. Creature switches, this has no effect.
 
-### Switch Types
+## Switch Types
 
 Type | Notes
 -- | --
