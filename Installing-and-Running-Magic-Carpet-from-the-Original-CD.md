@@ -7,9 +7,9 @@ On your C drive create the following directory:
 
 ## Configure dosboxMC.conf
 After installing DOS Box you must download the following file: https://github.com/thobbsinteractive/MCLevelEdit/blob/development/DOSBox/dosboxMC.conf  
+And copy it to `C:\Magic Carpet`  
 
-Edit the following lines in dosboxMC.conf  
-
+Edit the following lines in dosboxMC.conf:  
 Change this line to point to where you want Magic Carpet to being installed when it is first run from the CD in DOSBox  
 `mount C "C:\Magic Carpet"`  
 Change this line to point to the either your CD Drive:    
@@ -24,3 +24,30 @@ The best way to do this is to copy the existing DOS Box shortcut and edit to run
 `"C:\Program Files (x86)\DOSBox-0.74-3\DOSBox.exe" -conf "C:\Magic Carpet\dosboxMC.conf"`  
 
 <img width="399" height="565" alt="image" src="https://github.com/user-attachments/assets/f16703ee-094e-40f4-aeda-2713e09f558d" />
+
+## Running Magic Carpet
+If everything has been done right, Magic Carpet will run. If you are using Magic Carpet Plus, you will have to choose, pick Magic Carpet and NOT Hidden Worlds  
+
+<img width="642" height="506" alt="image" src="https://github.com/user-attachments/assets/4dc499c4-41a6-4428-ae43-c5a46658ce14" />
+
+Select your language:  
+
+<img width="643" height="506" alt="image" src="https://github.com/user-attachments/assets/a4e01c55-3c45-4652-bbed-f423af549bd2" />
+
+You now have to set the Sound Settings:  
+
+<img width="643" height="507" alt="image" src="https://github.com/user-attachments/assets/83312774-59a2-49b2-a79a-f6bc09178f0c" />
+
+Use the following Sound Settings:  
+- Sound Blaster 16  
+- Sound Blaster 16 FM  
+- I/O = 220  
+- IRQ = 5  
+- DNA = 1  
+
+Watch the Into and when you finally get to the main menu, click the spinning globe to start playing the first level
+Once the level loads, Press "R" to switch to High Res (otherwise it will be too fast to play)
+
+<img width="642" height="505" alt="image" src="https://github.com/user-attachments/assets/092bedba-ec55-4e3e-a065-27f6c40ec795" />
+
+
