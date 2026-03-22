@@ -4,25 +4,25 @@ Before you can run Magic Carpet from the original CD on a modern PC you will nee
 
 ## Create a Magic Carpet directory to run from
 On your C drive create the following directory:  
-`C:\Magic Carpet`
+`C:\CARPET`
 
 ## Configure dosboxMC.conf
 After installing DOS Box you must download the following file: https://github.com/thobbsinteractive/MCLevelEdit/blob/development/DOSBox/dosboxMC.conf  
-And copy it to `C:\Magic Carpet`  
+And copy it to `C:\CARPET`  
 
 Edit the following lines in dosboxMC.conf:  
 Change this line to point to where you want Magic Carpet to being installed when it is first run from the CD in DOSBox  
-`mount C "C:\Magic Carpet"`  
+`mount C "C:\CARPET"`  
 Change this line to point to the either your CD Drive:    
 `mount d d:\ -t cdrom`  
 OR an iso of the CD:  
-`imgmount d "C:\Magic Carpet\CD.iso" -t iso -fs iso`  
+`imgmount d "C:\CARPET\CD.iso" -t iso -fs iso`  
 OR you can also mount a folder as a CD drive:  
-`mount d "C:\Magic Carpet\CARPET.CD" -t cdrom`  
+`mount d "C:\CARPET\CARPET.CD" -t cdrom`  
 
 ## Launch DOS Box with the dosboxMC.conf
 The best way to do this is to copy the existing DOS Box shortcut and edit to run with the following command:  
-`"C:\Program Files (x86)\DOSBox-0.74-3\DOSBox.exe" -conf "C:\Magic Carpet\dosboxMC.conf"`  
+`"C:\Program Files (x86)\DOSBox-0.74-3\DOSBox.exe" -conf "C:\CARPET\dosboxMC.conf"`  
 
 <img width="399" height="565" alt="image" src="https://github.com/user-attachments/assets/f16703ee-094e-40f4-aeda-2713e09f558d" />
 
@@ -58,7 +58,7 @@ Create and Save or Load an existing Level: https://github.com/thobbsinteractive/
 
 Then open the Game Settings and set them accordingly:  
 
-<img width="992" height="573" alt="image" src="https://github.com/user-attachments/assets/112ea396-f712-4498-ba21-c93353c0827e" />
+<img width="853" height="492" alt="image" src="https://github.com/user-attachments/assets/1a6a445e-fb3e-44f8-9daf-933fd6187d73" />
 
 Click "Check Paths", if everything is okay you will see a success message. You can run your selected level now  
 
