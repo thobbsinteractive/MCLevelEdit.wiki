@@ -58,4 +58,4 @@ Create and Save or Load an existing Level: https://github.com/thobbsinteractive/
 
 Then open the Game Settings and set them accordingly:  
 
-<img width="1424" height="742" alt="image" src="https://github.com/user-attachments/assets/d1784b96-0002-4734-8aa1-2c045870e6aa" />
+<img width="992" height="573" alt="image" src="https://github.com/user-attachments/assets/112ea396-f712-4498-ba21-c93353c0827e" />
