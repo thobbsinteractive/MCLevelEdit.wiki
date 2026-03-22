@@ -1,3 +1,4 @@
+# Install and Run Magic Carpet
 ## Install DOS Box:
 Before you can run Magic Carpet from the original CD on a modern PC you will need to install the DOS Box emulator. You can download it here: https://sourceforge.net/projects/dosbox/
 
@@ -50,4 +51,11 @@ Once the level loads, Press "R" to switch to High Res (otherwise it will be too 
 
 <img width="642" height="505" alt="image" src="https://github.com/user-attachments/assets/092bedba-ec55-4e3e-a065-27f6c40ec795" />
 
+# Run the Level Editor
+Now that Magic Carpet is running it is time to run your own level. Install the Level Editor:  https://github.com/thobbsinteractive/MCLevelEdit/releases/latest  
 
+Create and Save or Load an existing Level: https://github.com/thobbsinteractive/MCLevelEdit/wiki#getting-started-by-building-a-basic-level
+
+Then open the Game Settings and set them accordingly:  
+
+<img width="1424" height="742" alt="image" src="https://github.com/user-attachments/assets/d1784b96-0002-4734-8aa1-2c045870e6aa" />
